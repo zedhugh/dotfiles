@@ -21,6 +21,7 @@ SSL_MODE = disable
 PATH = {{ gitea_work_path }}/data/gitea.db
 
 [server]
+HTTP_ADDR = 127.0.0.1
 HTTP_PORT = {{ gitea_http_port }}
 ROOT_URL = https://{{ gitea_domain }}/
 APP_DATA_PATH = {{ gitea_work_path }}/data
