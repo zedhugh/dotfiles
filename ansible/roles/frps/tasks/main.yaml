@@ -1,3 +1,6 @@
 ---
 - import_tasks: install.yaml
+  tags: frps-install
+
 - import_tasks: configure.yaml
+  tags: frps-config

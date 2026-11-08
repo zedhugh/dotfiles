@@ -23,6 +23,7 @@
 # 地址旁的 .sha256 文件取（get_url 按下载 URL 的文件名在其中匹配条目），
 # 避免在 vars 里维护一份哈希
 - name: 下载 Gitea 二进制
+  tags: gitea-upgrade
   get_url:
     url: "{{ gitea_download_url }}"
     dest: "{{ gitea_binary }}"
