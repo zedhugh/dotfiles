@@ -55,3 +55,6 @@ net-proxy/shadowsocks-rust ~amd64
 
 # qbittorrent
 net-p2p/qbittorrent ~amd64
+
+# nvidia vaapi support for firefox GPU decoding
+media-libs/nvidia-vaapi-driver ~amd64
