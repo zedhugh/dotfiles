@@ -12,6 +12,7 @@ dev-util/pycharm-community JetBrains-business JSON
 dev-util/pycharm-professional JetBrains-business JSON
 media-fonts/font-bh-ttf bh-luxi
 media-fonts/font-bh-type1 bh-luxi
+media-sound/qqmusic QQMusic-EULA
 media-tv/plex-media-server Plex
 net-analyzer/nmap NPSL
 net-im/deepin-wine-wechat Tencent
