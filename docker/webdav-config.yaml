@@ -1,6 +1,5 @@
 address: 127.0.0.1
 port: 46065
-auth: true
 prefix: /
 tls: false
 behind_proxy: true
@@ -35,6 +34,6 @@ users:
     permissions: CRUD
 
   - username: guest
-    password: "guest"
+    password: "{bcrypt}$2a$10$MeU6CQwaviMeTKZ1WF0P6eA.hXqxmfmerGa8NLrDWKR8YJhdILVnW"
     directory: /data/public
     permissions: R
