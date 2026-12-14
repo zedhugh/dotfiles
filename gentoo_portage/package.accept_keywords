@@ -58,3 +58,6 @@ net-p2p/qbittorrent ~amd64
 
 # nvidia vaapi support for firefox GPU decoding
 media-libs/nvidia-vaapi-driver ~amd64
+
+# qq music
+media-sound/qqmusic ~amd64
