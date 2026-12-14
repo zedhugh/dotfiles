@@ -21,7 +21,7 @@ services:
     command: sh -c "mkdir -p $$DIRS"
 
   WebDAV:
-    image: hacdias/webdav:latest
+    image: hacdias/webdav:v6.0.0
     container_name: webdav
     restart: always
     depends_on:

@@ -3,13 +3,12 @@ port: 46065
 auth: true
 prefix: /
 tls: false
-behindProxy: true
+behind_proxy: true
 log:
   format: console
   colors: true
   outputs:
     - /logs/webdav.log
-logLevel: info
 
 directory: /data
 permissions: R
