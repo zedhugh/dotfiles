@@ -1,4 +1,4 @@
-address: 127.0.0.1
+address: 0.0.0.0
 port: 46065
 prefix: /
 tls: false
@@ -31,6 +31,11 @@ users:
   - username: v2rayNG
     password: "{bcrypt}$2a$10$jvjejyOea8Xqsik8a9M71.rvC/0kdFah2WuMCTKHBQJ8PxGkdFmKC"
     directory: /data/users/v2rayNG
+    permissions: CRUD
+
+  - username: fqq
+    password: "{bcrypt}$2a$10$bi/RGYi4qgq66XiVuGzile0ucmC/Afs2UG6xTv9/qH6G.vFbU8HMu"
+    directory: /data/users/fqq
     permissions: CRUD
 
   - username: guest
